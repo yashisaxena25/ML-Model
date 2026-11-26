@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Lakeside Multispeciality Hospital",
+    "type": "Hospital",
+    "area": "Indiranagar",
+    "address": "12, Indiranagar Main Road, Indiranagar, Bengaluru",
+    "phone": "+91 80 4000 1210",
+    "has_emergency": true,
+    "demo_map_xy": [
+      62,
+      38
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Greenleaf Family Clinic",
+    "type": "Clinic",
+    "area": "Koramangala",
+    "address": "19, Koramangala Main Road, Koramangala, Bengaluru",
+    "phone": "+91 80 4000 1211",
+    "has_emergency": false,
+    "demo_map_xy": [
+      55,
+      62
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sunrise Heart & Lung Centre",
+    "type": "Hospital",
+    "area": "HSR Layout",
+    "address": "26, HSR Layout Main Road, HSR Layout, Bengaluru",
+    "phone": "+91 80 4000 1212",
+    "has_emergency": true,
+    "demo_map_xy": [
+      64,
+      75
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Cedar Neuro & Spine Institute",
+    "type": "Hospital",
+    "area": "Jayanagar",
+    "address": "33, Jayanagar Main Road, Jayanagar, Bengaluru",
+    "phone": "+91 80 4000 1213",
+    "has_emergency": true,
+    "demo_map_xy": [
+      36,
+      67
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Banyan General Hospital",
+    "type": "Hospital",
+    "area": "Malleshwaram",
+    "address": "40, Malleshwaram Main Road, Malleshwaram, Bengaluru",
+    "phone": "+91 80 4000 1214",
+    "has_emergency": true,
+    "demo_map_xy": [
+      33,
+      28
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Northgate Medical Centre",
+    "type": "Hospital",
+    "area": "Hebbal",
+    "address": "47, Hebbal Main Road, Hebbal, Bengaluru",
+    "phone": "+91 80 4000 1215",
+    "has_emergency": true,
+    "demo_map_xy": [
+      46,
+      12
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Bluewater Clinic",
+    "type": "Clinic",
+    "area": "Whitefield",
+    "address": "54, Whitefield Main Road, Whitefield, Bengaluru",
+    "phone": "+91 80 4000 1216",
+    "has_emergency": false,
+    "demo_map_xy": [
+      89,
+      42
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Willow Wellness & Mind Clinic",
+    "type": "Clinic",
+    "area": "Marathahalli",
+    "address": "61, Marathahalli Main Road, Marathahalli, Bengaluru",
+    "phone": "+91 80 4000 1217",
+    "has_emergency": false,
+    "demo_map_xy": [
+      77,
+      53
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "General Physician",
+    "typical_qualifications": "MBBS, MD (Internal Medicine)"
+  },
+  {
+    "id": 2,
+    "name": "Pulmonologist",
+    "typical_qualifications": "MBBS, MD (Pulmonary Medicine)"
+  },
+  {
+    "id": 3,
+    "name": "Gastroenterologist",
+    "typical_qualifications": "MBBS, MD, DM (Gastroenterology)"
+  },
+  {
+    "id": 4,
+    "name": "Neurologist",
+    "typical_qualifications": "MBBS, MD, DM (Neurology)"
+  },
+  {
+    "id": 5,
+    "name": "Cardiologist",
+    "typical_qualifications": "MBBS, MD, DM (Cardiology)"
+  },
+  {
+    "id": 6,
+    "name": "Endocrinologist",
+    "typical_qualifications": "MBBS, MD, DM (Endocrinology)"
+  },
+  {
+    "id": 7,
+    "name": "Psychiatrist",
+    "typical_qualifications": "MBBS, MD (Psychiatry)"
+  },
+  {
+    "id": 8,
+    "name": "Orthopaedic Surgeon",
+    "typical_qualifications": "MBBS, MS (Orthopaedics)"
+  },
+  {
+    "id": 9,
+    "name": "Rheumatologist",
+    "typical_qualifications": "MBBS, MD, DM (Rheumatology)"
+  },
+  {
+    "id": 10,
+    "name": "Dermatologist",
+    "typical_qualifications": "MBBS, MD (Dermatology)"
+  },
+  {
+    "id": 11,
+    "name": "Infectious Disease Specialist",
+    "typical_qualifications": "MBBS, MD (Infectious Diseases)"
+  },
+  {
+    "id": 12,
+    "name": "Nephrologist",
+    "typical_qualifications": "MBBS, MD, DM (Nephrology)"
+  }
+]

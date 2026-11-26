@@ -1,0 +1,675 @@
+[
+  {
+    "id": "cold",
+    "name": "Common cold",
+    "aliases": [
+      "cold"
+    ],
+    "overview": "A mild viral infection of the nose and throat that usually clears up within 7–10 days.",
+    "causes": [
+      "Rhinoviruses and other respiratory viruses",
+      "Spread through droplets and contaminated hands"
+    ],
+    "risk_factors": [
+      "Close contact with infected people",
+      "Young children in the household",
+      "Weakened immunity"
+    ],
+    "severity_level": "Mild",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Symptoms last more than 10 days or get worse",
+      "Fever above 39°C or lasting more than 3 days",
+      "Breathing difficulty or chest pain"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "flu",
+    "name": "Influenza (flu)",
+    "aliases": [
+      "flu",
+      "influenza"
+    ],
+    "overview": "A contagious respiratory illness caused by influenza viruses, often starting suddenly with fever and body aches.",
+    "causes": [
+      "Influenza A and B viruses"
+    ],
+    "risk_factors": [
+      "Age over 65 or under 5",
+      "Pregnancy",
+      "Chronic heart, lung or kidney disease",
+      "Diabetes"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Difficulty breathing",
+      "Chest pain",
+      "Confusion",
+      "Symptoms improve, then return worse",
+      "People in high-risk groups should see a doctor early"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "covid",
+    "name": "COVID-19",
+    "aliases": [
+      "covid",
+      "corona"
+    ],
+    "overview": "A respiratory illness caused by SARS-CoV-2, ranging from mild cold-like symptoms to severe pneumonia.",
+    "causes": [
+      "SARS-CoV-2 virus spread through respiratory droplets and aerosols"
+    ],
+    "risk_factors": [
+      "Older age",
+      "Not vaccinated",
+      "Obesity, diabetes, heart or lung disease",
+      "Weakened immunity"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Difficulty breathing or oxygen saturation below 94%",
+      "Persistent chest pain",
+      "Confusion or bluish lips"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "asthma",
+    "name": "Asthma",
+    "aliases": [
+      "asthma"
+    ],
+    "overview": "A long-term condition in which the airways become inflamed and narrow, causing episodes of wheezing and breathlessness.",
+    "causes": [
+      "Airway inflammation triggered by allergens, smoke, cold air, exercise or infections"
+    ],
+    "risk_factors": [
+      "Family history of asthma or allergies",
+      "Eczema or hay fever",
+      "Smoking or second-hand smoke",
+      "Air pollution"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Reliever inhaler is not helping",
+      "Too breathless to speak in full sentences",
+      "Lips or fingertips turning blue — emergency"
+    ],
+    "specialization_id": 2,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "pneumonia",
+    "name": "Pneumonia",
+    "aliases": [
+      "pneumonia",
+      "lung",
+      "infection"
+    ],
+    "overview": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid.",
+    "causes": [
+      "Bacteria such as Streptococcus pneumoniae",
+      "Viruses including influenza and SARS-CoV-2",
+      "Fungi (less common)"
+    ],
+    "risk_factors": [
+      "Age over 65 or under 2",
+      "Smoking",
+      "Chronic lung disease",
+      "Weakened immunity"
+    ],
+    "severity_level": "Serious",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Difficulty breathing",
+      "Chest pain",
+      "Persistent fever above 39°C",
+      "Confusion in older adults"
+    ],
+    "specialization_id": 2,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "gerd",
+    "name": "Acid reflux (GERD)",
+    "aliases": [
+      "gerd",
+      "reflux",
+      "acidity"
+    ],
+    "overview": "A condition in which stomach acid repeatedly flows back into the food pipe, irritating its lining.",
+    "causes": [
+      "Weak lower oesophageal sphincter",
+      "Hiatal hernia",
+      "Large or late meals"
+    ],
+    "risk_factors": [
+      "Obesity",
+      "Pregnancy",
+      "Smoking",
+      "Spicy or fatty food, alcohol and caffeine"
+    ],
+    "severity_level": "Mild",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Difficulty or pain when swallowing",
+      "Vomiting blood or black stools",
+      "Unintentional weight loss",
+      "Chest pain — heart causes must be ruled out first"
+    ],
+    "specialization_id": 3,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "gastro",
+    "name": "Gastroenteritis",
+    "aliases": [
+      "stomach",
+      "flu",
+      "gastroenteritis",
+      "food",
+      "poisoning"
+    ],
+    "overview": "Inflammation of the stomach and intestines, usually from a viral or bacterial infection.",
+    "causes": [
+      "Norovirus or rotavirus",
+      "Bacteria from contaminated food or water",
+      "Parasites"
+    ],
+    "risk_factors": [
+      "Unsafe drinking water",
+      "Poor food hygiene",
+      "Young children and older adults"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Signs of dehydration — very little urine, dizziness",
+      "Blood in stool",
+      "Vomiting for more than 48 hours",
+      "Fever above 39°C"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "migraine",
+    "name": "Migraine",
+    "aliases": [
+      "migraine"
+    ],
+    "overview": "A neurological condition causing recurrent, often one-sided, throbbing headaches with sensitivity to light and sound.",
+    "causes": [
+      "Changes in brain activity and blood vessels",
+      "Triggers such as stress, poor sleep, hormones or certain foods"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Female sex",
+      "Age 15–55"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Sudden \"worst ever\" headache — emergency",
+      "Headache with weakness, confusion or speech change",
+      "New headaches after age 50"
+    ],
+    "specialization_id": 4,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "tension",
+    "name": "Tension-type headache",
+    "aliases": [
+      "tension",
+      "headache",
+      "stress",
+      "headache"
+    ],
+    "overview": "The most common type of headache — a dull, band-like pressure around the head, often linked to stress or posture.",
+    "causes": [
+      "Muscle tension",
+      "Stress, poor posture, eye strain or poor sleep"
+    ],
+    "risk_factors": [
+      "Long hours at screens",
+      "Ongoing stress",
+      "Irregular sleep"
+    ],
+    "severity_level": "Mild",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Headaches becoming more frequent",
+      "Needing pain relief more than 2–3 days a week",
+      "Any neurological symptoms"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "htn",
+    "name": "High blood pressure (hypertension)",
+    "aliases": [
+      "hypertension",
+      "blood",
+      "pressure",
+      "bp"
+    ],
+    "overview": "Persistently raised blood pressure, often without symptoms, which increases the risk of heart attack, stroke and kidney disease.",
+    "causes": [
+      "Usually no single cause (primary hypertension)",
+      "Kidney or hormonal conditions (secondary hypertension)"
+    ],
+    "risk_factors": [
+      "High salt intake",
+      "Obesity",
+      "Physical inactivity",
+      "Family history",
+      "Older age",
+      "Diabetes"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "A reading of 180/120 or higher with symptoms — emergency",
+      "Repeated readings above 140/90"
+    ],
+    "specialization_id": 5,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "acs",
+    "name": "Heart attack (acute coronary syndrome)",
+    "aliases": [
+      "heart",
+      "attack",
+      "acs",
+      "angina"
+    ],
+    "overview": "Reduced blood flow to the heart muscle, usually from a blocked coronary artery. This is a medical emergency.",
+    "causes": [
+      "Rupture of fatty plaque in a coronary artery with clot formation"
+    ],
+    "risk_factors": [
+      "Smoking",
+      "High blood pressure or cholesterol",
+      "Diabetes",
+      "Family history",
+      "Older age"
+    ],
+    "severity_level": "Emergency",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Call emergency services immediately for chest pain lasting more than a few minutes"
+    ],
+    "specialization_id": 5,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "stroke",
+    "name": "Stroke",
+    "aliases": [
+      "stroke"
+    ],
+    "overview": "An interruption of blood supply to part of the brain. Every minute counts — remember BE FAST: Balance, Eyes, Face, Arms, Speech, Time.",
+    "causes": [
+      "A blocked artery (ischaemic stroke)",
+      "Bleeding in the brain (haemorrhagic stroke)"
+    ],
+    "risk_factors": [
+      "High blood pressure",
+      "Atrial fibrillation",
+      "Diabetes",
+      "Smoking"
+    ],
+    "severity_level": "Emergency",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Call emergency services immediately and note the time symptoms started"
+    ],
+    "specialization_id": 4,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "mening",
+    "name": "Meningitis",
+    "aliases": [
+      "meningitis"
+    ],
+    "overview": "Inflammation of the membranes around the brain and spinal cord, usually due to infection. Bacterial meningitis is an emergency.",
+    "causes": [
+      "Bacteria such as meningococcus or pneumococcus",
+      "Viruses",
+      "Rarely, fungi"
+    ],
+    "risk_factors": [
+      "Young children and young adults",
+      "Crowded living conditions",
+      "Weakened immunity",
+      "Missed vaccinations"
+    ],
+    "severity_level": "Emergency",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Seek emergency care immediately for fever with a stiff neck, confusion or a rash that does not fade under pressure"
+    ],
+    "specialization_id": 11,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "t2d",
+    "name": "Type 2 diabetes",
+    "aliases": [
+      "diabetes",
+      "sugar"
+    ],
+    "overview": "A long-term condition in which the body does not use insulin well, leading to high blood sugar.",
+    "causes": [
+      "Insulin resistance",
+      "Reduced insulin production over time"
+    ],
+    "risk_factors": [
+      "Overweight",
+      "Physical inactivity",
+      "Family history",
+      "South Asian ancestry",
+      "Age over 35"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Extreme thirst with confusion or drowsiness",
+      "Foot wounds that do not heal",
+      "Blood sugar persistently above target"
+    ],
+    "specialization_id": 6,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "hypo",
+    "name": "Hypothyroidism",
+    "aliases": [
+      "thyroid",
+      "hypothyroid",
+      "underactive",
+      "thyroid"
+    ],
+    "overview": "An underactive thyroid gland that produces too little thyroid hormone, slowing the body's metabolism.",
+    "causes": [
+      "Hashimoto's thyroiditis (autoimmune)",
+      "Iodine deficiency",
+      "Previous thyroid surgery or treatment"
+    ],
+    "risk_factors": [
+      "Female sex",
+      "Age over 60",
+      "Family history",
+      "Other autoimmune conditions"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Symptoms persisting for several weeks",
+      "Planning pregnancy with a known thyroid condition"
+    ],
+    "specialization_id": 6,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "anemia",
+    "name": "Iron-deficiency anaemia",
+    "aliases": [
+      "anemia",
+      "anaemia",
+      "low",
+      "iron",
+      "low",
+      "hemoglobin"
+    ],
+    "overview": "Too few healthy red blood cells because of insufficient iron, reducing oxygen delivery around the body.",
+    "causes": [
+      "Low dietary iron",
+      "Blood loss, such as heavy periods or gut bleeding",
+      "Poor absorption",
+      "Pregnancy"
+    ],
+    "risk_factors": [
+      "Women of reproductive age",
+      "Pregnancy",
+      "Unplanned vegetarian diets",
+      "Frequent blood donation"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Breathlessness at rest",
+      "Chest pain",
+      "Black or bloody stools"
+    ],
+    "specialization_id": 1,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "dep",
+    "name": "Depression",
+    "aliases": [
+      "depression",
+      "depressed"
+    ],
+    "overview": "A common mental health condition with persistent low mood or loss of interest lasting two weeks or more, affecting daily life.",
+    "causes": [
+      "A combination of genetic, biological, psychological and life-event factors"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Major stress or loss",
+      "Chronic illness",
+      "Substance use"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Any thoughts of self-harm — seek help immediately",
+      "Symptoms lasting more than 2 weeks",
+      "Difficulty functioning at work or home"
+    ],
+    "specialization_id": 7,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "gad",
+    "name": "Generalised anxiety disorder",
+    "aliases": [
+      "anxiety",
+      "gad"
+    ],
+    "overview": "Persistent, excessive worry about everyday things that is hard to control and lasts for months.",
+    "causes": [
+      "Genetics, brain chemistry, stress and life experiences"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Chronic stress",
+      "Other mental health conditions",
+      "High caffeine or substance use"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Anxiety interfering with daily life",
+      "Frequent panic attacks",
+      "Thoughts of self-harm"
+    ],
+    "specialization_id": 7,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "oa",
+    "name": "Osteoarthritis",
+    "aliases": [
+      "osteoarthritis",
+      "arthritis",
+      "knee",
+      "pain"
+    ],
+    "overview": "Wear-and-tear arthritis in which joint cartilage breaks down, causing pain and stiffness, most often in the knees, hips and hands.",
+    "causes": [
+      "Cartilage degeneration with age and use"
+    ],
+    "risk_factors": [
+      "Age over 50",
+      "Obesity",
+      "Previous joint injury",
+      "Female sex"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Joint pain that limits daily activity",
+      "Sudden swelling, redness or warmth in a joint"
+    ],
+    "specialization_id": 8,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "ra",
+    "name": "Rheumatoid arthritis",
+    "aliases": [
+      "rheumatoid",
+      "arthritis",
+      "ra"
+    ],
+    "overview": "An autoimmune condition in which the immune system attacks joint linings, causing painful, swollen joints, often on both sides of the body.",
+    "causes": [
+      "Autoimmune — the exact trigger is unknown"
+    ],
+    "risk_factors": [
+      "Female sex",
+      "Family history",
+      "Smoking",
+      "Age 30–60"
+    ],
+    "severity_level": "Moderate",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Swollen joints for more than a few weeks",
+      "Morning stiffness lasting more than 30 minutes"
+    ],
+    "specialization_id": 9,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "eczema",
+    "name": "Eczema (atopic dermatitis)",
+    "aliases": [
+      "eczema",
+      "dermatitis"
+    ],
+    "overview": "A chronic skin condition causing dry, itchy, inflamed patches that flare and settle over time.",
+    "causes": [
+      "Skin barrier dysfunction",
+      "Immune response",
+      "Triggers such as soaps, allergens, sweat and stress"
+    ],
+    "risk_factors": [
+      "Family history of eczema, asthma or hay fever",
+      "Onset in childhood"
+    ],
+    "severity_level": "Mild",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Skin looks infected — weeping, crusting or painful",
+      "Not improving with moisturisers"
+    ],
+    "specialization_id": 10,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "dengue",
+    "name": "Dengue fever",
+    "aliases": [
+      "dengue"
+    ],
+    "overview": "A mosquito-borne viral infection common in tropical regions, causing high fever and severe body aches.",
+    "causes": [
+      "Dengue virus spread by Aedes mosquitoes"
+    ],
+    "risk_factors": [
+      "Living in or travelling to endemic areas",
+      "Monsoon season",
+      "A previous dengue infection raises the risk of severe dengue"
+    ],
+    "severity_level": "Serious",
+    "is_chronic": false,
+    "when_to_seek_care": [
+      "Warning signs: severe abdominal pain, persistent vomiting, bleeding gums, blood in vomit or stool, or unusual drowsiness — go to hospital"
+    ],
+    "specialization_id": 11,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  },
+  {
+    "id": "ckd",
+    "name": "Chronic kidney disease",
+    "aliases": [
+      "kidney",
+      "ckd",
+      "renal"
+    ],
+    "overview": "A gradual loss of kidney function over months or years, often without symptoms until it is advanced.",
+    "causes": [
+      "Diabetes",
+      "High blood pressure",
+      "Glomerulonephritis",
+      "Polycystic kidney disease"
+    ],
+    "risk_factors": [
+      "Diabetes",
+      "Hypertension",
+      "Family history",
+      "Age over 60",
+      "Long-term painkiller use"
+    ],
+    "severity_level": "Serious",
+    "is_chronic": true,
+    "when_to_seek_care": [
+      "Reduced urine output",
+      "Severe swelling or breathlessness",
+      "Confusion"
+    ],
+    "specialization_id": 12,
+    "review_status": "sample_pending_clinical_review",
+    "is_active": true
+  }
+]

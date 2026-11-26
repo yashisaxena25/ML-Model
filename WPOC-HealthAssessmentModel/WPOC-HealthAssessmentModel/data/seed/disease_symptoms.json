@@ -1,0 +1,817 @@
+[
+  {
+    "disease_id": "cold",
+    "symptom_id": "runny",
+    "weight": "key"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "congestion",
+    "weight": "key"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "sneeze",
+    "weight": "key"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "throat",
+    "weight": "key"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "cough",
+    "weight": "common"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "headache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "cold",
+    "symptom_id": "fever",
+    "weight": "common"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "fever",
+    "weight": "key"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "myalgia",
+    "weight": "key"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "cough",
+    "weight": "key"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "chills",
+    "weight": "key"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "headache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "throat",
+    "weight": "common"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "runny",
+    "weight": "common"
+  },
+  {
+    "disease_id": "flu",
+    "symptom_id": "bodyache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "fever",
+    "weight": "key"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "cough",
+    "weight": "key"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "throat",
+    "weight": "key"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "sob",
+    "weight": "common"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "headache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "myalgia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "congestion",
+    "weight": "common"
+  },
+  {
+    "disease_id": "covid",
+    "symptom_id": "diarrhea",
+    "weight": "common"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "wheeze",
+    "weight": "key"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "sob",
+    "weight": "key"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "chesttight",
+    "weight": "key"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "cough",
+    "weight": "key"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "asthma",
+    "symptom_id": "insomnia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "fever",
+    "weight": "key"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "phlegm",
+    "weight": "key"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "sob",
+    "weight": "key"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "cough",
+    "weight": "key"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "chills",
+    "weight": "common"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "chestpain",
+    "weight": "common"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "pneumonia",
+    "symptom_id": "confusion",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "heartburn",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "regurg",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "chestpain",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "swallow",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "cough",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "nausea",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gerd",
+    "symptom_id": "throat",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "diarrhea",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "vomit",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "nausea",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "abdpain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "fever",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "myalgia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gastro",
+    "symptom_id": "appetite",
+    "weight": "common"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "headache",
+    "weight": "key"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "photo",
+    "weight": "key"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "nausea",
+    "weight": "key"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "aura",
+    "weight": "key"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "vomit",
+    "weight": "common"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "dizzy",
+    "weight": "common"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "blurvis",
+    "weight": "common"
+  },
+  {
+    "disease_id": "migraine",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "headache",
+    "weight": "key"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "concentrate",
+    "weight": "common"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "insomnia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "irritable",
+    "weight": "common"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "tension",
+    "symptom_id": "backpain",
+    "weight": "common"
+  },
+  {
+    "disease_id": "htn",
+    "symptom_id": "highbp",
+    "weight": "key"
+  },
+  {
+    "disease_id": "htn",
+    "symptom_id": "headache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "htn",
+    "symptom_id": "dizzy",
+    "weight": "common"
+  },
+  {
+    "disease_id": "htn",
+    "symptom_id": "blurvis",
+    "weight": "common"
+  },
+  {
+    "disease_id": "htn",
+    "symptom_id": "palp",
+    "weight": "common"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "chestpain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "armpain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "sob",
+    "weight": "common"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "nausea",
+    "weight": "common"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "dizzy",
+    "weight": "common"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "faint",
+    "weight": "common"
+  },
+  {
+    "disease_id": "acs",
+    "symptom_id": "palp",
+    "weight": "common"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "weakside",
+    "weight": "key"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "slurred",
+    "weight": "key"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "confusion",
+    "weight": "key"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "numb",
+    "weight": "common"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "blurvis",
+    "weight": "common"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "dizzy",
+    "weight": "common"
+  },
+  {
+    "disease_id": "stroke",
+    "symptom_id": "headache",
+    "weight": "common"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "fever",
+    "weight": "key"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "neckstiff",
+    "weight": "key"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "headache",
+    "weight": "key"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "photo",
+    "weight": "common"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "vomit",
+    "weight": "common"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "confusion",
+    "weight": "common"
+  },
+  {
+    "disease_id": "mening",
+    "symptom_id": "rash",
+    "weight": "common"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "thirst",
+    "weight": "key"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "urination",
+    "weight": "key"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "blurvis",
+    "weight": "common"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "slowheal",
+    "weight": "common"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "numb",
+    "weight": "common"
+  },
+  {
+    "disease_id": "t2d",
+    "symptom_id": "wloss",
+    "weight": "common"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "wgain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "coldint",
+    "weight": "key"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "dryskin",
+    "weight": "common"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "hairthin",
+    "weight": "common"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "constip",
+    "weight": "common"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "sad",
+    "weight": "common"
+  },
+  {
+    "disease_id": "hypo",
+    "symptom_id": "memory",
+    "weight": "common"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "pale",
+    "weight": "key"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "dizzy",
+    "weight": "common"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "sob",
+    "weight": "common"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "palp",
+    "weight": "common"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "hairthin",
+    "weight": "common"
+  },
+  {
+    "disease_id": "anemia",
+    "symptom_id": "coldint",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "sad",
+    "weight": "key"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "anhedonia",
+    "weight": "key"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "insomnia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "concentrate",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "appetite",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "irritable",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dep",
+    "symptom_id": "selfharm",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "anxious",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "restless",
+    "weight": "key"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "insomnia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "irritable",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "concentrate",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "palp",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "panic",
+    "weight": "common"
+  },
+  {
+    "disease_id": "gad",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "oa",
+    "symptom_id": "jointpain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "oa",
+    "symptom_id": "stiff",
+    "weight": "key"
+  },
+  {
+    "disease_id": "oa",
+    "symptom_id": "jointswell",
+    "weight": "common"
+  },
+  {
+    "disease_id": "oa",
+    "symptom_id": "backpain",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "jointswell",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "stiff",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "jointpain",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "fever",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ra",
+    "symptom_id": "myalgia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "eczema",
+    "symptom_id": "itch",
+    "weight": "key"
+  },
+  {
+    "disease_id": "eczema",
+    "symptom_id": "dryskin",
+    "weight": "key"
+  },
+  {
+    "disease_id": "eczema",
+    "symptom_id": "rash",
+    "weight": "key"
+  },
+  {
+    "disease_id": "eczema",
+    "symptom_id": "insomnia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "fever",
+    "weight": "key"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "bodyache",
+    "weight": "key"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "headache",
+    "weight": "key"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "rash",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "myalgia",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "nausea",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "vomit",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "jointpain",
+    "weight": "common"
+  },
+  {
+    "disease_id": "dengue",
+    "symptom_id": "fatigue",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "legswell",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "fatigue",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "urination",
+    "weight": "key"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "nausea",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "itch",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "appetite",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "highbp",
+    "weight": "common"
+  },
+  {
+    "disease_id": "ckd",
+    "symptom_id": "sob",
+    "weight": "common"
+  }
+]

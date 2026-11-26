@@ -1,0 +1,44 @@
+[
+  {
+    "id": "diab",
+    "name": "Diabetes Support Community",
+    "disease_id": "t2d",
+    "description": "Everyday tips on food, activity and staying on top of check-ups.",
+    "member_count": 2140
+  },
+  {
+    "id": "kid",
+    "name": "Kidney Disease Support Group",
+    "disease_id": "ckd",
+    "description": "For people living with CKD and their carers, from early stages to dialysis.",
+    "member_count": 860
+  },
+  {
+    "id": "heart",
+    "name": "Heart Health Community",
+    "disease_id": "acs",
+    "description": "Recovery, cardiac rehab and heart-healthy living.",
+    "member_count": 1530
+  },
+  {
+    "id": "thy",
+    "name": "Thyroid Support Group",
+    "disease_id": "hypo",
+    "description": "Living well with thyroid conditions.",
+    "member_count": 1210
+  },
+  {
+    "id": "mind",
+    "name": "Mental Wellness Community",
+    "disease_id": "dep",
+    "description": "A gentle space to talk about mood, anxiety and coping.",
+    "member_count": 3020
+  },
+  {
+    "id": "asth",
+    "name": "Asthma & Allergy Circle",
+    "disease_id": "asthma",
+    "description": "Triggers, seasons and breathing easier.",
+    "member_count": 940
+  }
+]

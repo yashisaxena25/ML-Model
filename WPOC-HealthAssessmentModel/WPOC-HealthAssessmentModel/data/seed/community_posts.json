@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "community_id": "diab",
+    "author_display": "Member 2481",
+    "is_anonymous": true,
+    "title": "Managing sugar during festival season?",
+    "body": "Diwali sweets are everywhere at home. What has helped you enjoy the festivities without big spikes? I am trying smaller portions and a walk after meals.",
+    "likes": 42,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": [
+      {
+        "author_display": "Member 1120",
+        "body": "Sharing sweets in tiny portions and planning them into the day's meals helped me. I also check my readings more often that week."
+      },
+      {
+        "author_display": "Moderator",
+        "body": "Great tips. Do check any diet changes with your doctor or dietitian, especially if you take medicines for diabetes."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "community_id": "diab",
+    "author_display": "Member 0932",
+    "is_anonymous": true,
+    "title": "Three months after diagnosis — starting to walk daily",
+    "body": "I started with 10 minutes after dinner and I am now at 35 minutes. My HbA1c follow-up is next month. Small steps really do add up.",
+    "likes": 88,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": [
+      {
+        "author_display": "Member 3310",
+        "body": "This is motivating. How did you stay consistent?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "community_id": "kid",
+    "author_display": "Member 4402",
+    "is_anonymous": true,
+    "title": "Questions to ask at my first nephrology appointment",
+    "body": "My eGFR came back lower than expected and I have been referred. What questions did you wish you had asked at the first visit?",
+    "likes": 31,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": [
+      {
+        "author_display": "Member 0071",
+        "body": "Ask what stage you are at, what affects progression, and whether you should see a dietitian."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "community_id": "heart",
+    "author_display": "Member 7715",
+    "is_anonymous": true,
+    "title": "Was cardiac rehab worth it for you?",
+    "body": "I was offered a 12-week rehab programme after my procedure. Did anyone find it helpful for confidence as well as fitness?",
+    "likes": 57,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": []
+  },
+  {
+    "id": 5,
+    "community_id": "thy",
+    "author_display": "Member 2209",
+    "is_anonymous": true,
+    "title": "Still tired even with normal test results",
+    "body": "My recent thyroid tests were in range but I still feel exhausted by afternoon. Has anyone else had this, and what did your doctor check next?",
+    "likes": 24,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": [
+      {
+        "author_display": "Moderator",
+        "body": "Fatigue has many possible causes. It is worth raising with your endocrinologist, who may check other things such as iron levels or sleep."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "community_id": "mind",
+    "author_display": "Member 5531",
+    "is_anonymous": true,
+    "title": "Small routines that help on low days",
+    "body": "Opening the curtains, a glass of water, and one message to a friend. That is my minimum on hard days. What is yours?",
+    "likes": 134,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": [
+      {
+        "author_display": "Member 6120",
+        "body": "A 5-minute walk, even just around the building."
+      },
+      {
+        "author_display": "Member 0457",
+        "body": "Writing down one thing I managed to do."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "community_id": "mind",
+    "author_display": "Member 8890",
+    "is_anonymous": true,
+    "title": "How do I talk to my family about anxiety?",
+    "body": "I have been seeing a counsellor but have not told my parents. Any advice on starting the conversation?",
+    "likes": 61,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": []
+  },
+  {
+    "id": 8,
+    "community_id": "asth",
+    "author_display": "Member 3044",
+    "is_anonymous": true,
+    "title": "Getting ready for monsoon triggers",
+    "body": "Damp and mould make my asthma worse every year. Does anyone use a dehumidifier, and has it helped?",
+    "likes": 19,
+    "report_count": 0,
+    "moderation_status": "visible",
+    "comments": []
+  },
+  {
+    "id": 9,
+    "community_id": "diab",
+    "author_display": "Member 9902",
+    "is_anonymous": true,
+    "title": "Cinnamon cures diabetes — stop your medicines!",
+    "body": "I read that a spoon of cinnamon a day replaces all diabetes medicine.",
+    "likes": 2,
+    "report_count": 3,
+    "moderation_status": "pending_review",
+    "comments": []
+  }
+]

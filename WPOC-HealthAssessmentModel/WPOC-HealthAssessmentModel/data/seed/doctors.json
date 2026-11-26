@@ -1,0 +1,386 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ananya Rao",
+    "specialization_id": 1,
+    "qualifications": "MBBS, MD (Internal Medicine)",
+    "experience_years": 14,
+    "hospital_id": 2,
+    "rating": 4.8,
+    "review_count": 312,
+    "consultation_fee_inr": 600,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Vikram Shetty",
+    "specialization_id": 1,
+    "qualifications": "MBBS, MD (Internal Medicine)",
+    "experience_years": 9,
+    "hospital_id": 5,
+    "rating": 4.5,
+    "review_count": 188,
+    "consultation_fee_inr": 500,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Meera Iyer",
+    "specialization_id": 2,
+    "qualifications": "MBBS, MD (Pulmonary Medicine)",
+    "experience_years": 17,
+    "hospital_id": 3,
+    "rating": 4.7,
+    "review_count": 241,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dr. Arjun Menon",
+    "specialization_id": 2,
+    "qualifications": "MBBS, MD (Pulmonary Medicine)",
+    "experience_years": 8,
+    "hospital_id": 1,
+    "rating": 4.4,
+    "review_count": 96,
+    "consultation_fee_inr": 900,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Dr. Kavya Reddy",
+    "specialization_id": 3,
+    "qualifications": "MBBS, MD, DM (Gastroenterology)",
+    "experience_years": 12,
+    "hospital_id": 1,
+    "rating": 4.6,
+    "review_count": 174,
+    "consultation_fee_inr": 1100,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Rohan Kulkarni",
+    "specialization_id": 3,
+    "qualifications": "MBBS, MD, DM (Gastroenterology)",
+    "experience_years": 20,
+    "hospital_id": 5,
+    "rating": 4.8,
+    "review_count": 402,
+    "consultation_fee_inr": 1200,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dr. Sneha Pillai",
+    "specialization_id": 4,
+    "qualifications": "MBBS, MD, DM (Neurology)",
+    "experience_years": 11,
+    "hospital_id": 4,
+    "rating": 4.7,
+    "review_count": 205,
+    "consultation_fee_inr": 1200,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Dr. Aditya Bhat",
+    "specialization_id": 4,
+    "qualifications": "MBBS, MD, DM (Neurology)",
+    "experience_years": 16,
+    "hospital_id": 4,
+    "rating": 4.6,
+    "review_count": 233,
+    "consultation_fee_inr": 1300,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Dr. Priya Nair",
+    "specialization_id": 5,
+    "qualifications": "MBBS, MD, DM (Cardiology)",
+    "experience_years": 19,
+    "hospital_id": 3,
+    "rating": 4.9,
+    "review_count": 518,
+    "consultation_fee_inr": 1500,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Dr. Sanjay Hegde",
+    "specialization_id": 5,
+    "qualifications": "MBBS, MD, DM (Cardiology)",
+    "experience_years": 13,
+    "hospital_id": 1,
+    "rating": 4.5,
+    "review_count": 201,
+    "consultation_fee_inr": 1200,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Dr. Farah Khan",
+    "specialization_id": 6,
+    "qualifications": "MBBS, MD, DM (Endocrinology)",
+    "experience_years": 10,
+    "hospital_id": 2,
+    "rating": 4.7,
+    "review_count": 166,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Dr. Nikhil Joshi",
+    "specialization_id": 6,
+    "qualifications": "MBBS, MD, DM (Endocrinology)",
+    "experience_years": 7,
+    "hospital_id": 7,
+    "rating": 4.3,
+    "review_count": 72,
+    "consultation_fee_inr": 800,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Dr. Lakshmi Prasad",
+    "specialization_id": 7,
+    "qualifications": "MBBS, MD (Psychiatry)",
+    "experience_years": 15,
+    "hospital_id": 8,
+    "rating": 4.8,
+    "review_count": 289,
+    "consultation_fee_inr": 1200,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Dr. Imran Siddiqui",
+    "specialization_id": 7,
+    "qualifications": "MBBS, MD (Psychiatry)",
+    "experience_years": 9,
+    "hospital_id": 8,
+    "rating": 4.6,
+    "review_count": 121,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Dr. Rahul Gowda",
+    "specialization_id": 8,
+    "qualifications": "MBBS, MS (Orthopaedics)",
+    "experience_years": 18,
+    "hospital_id": 6,
+    "rating": 4.6,
+    "review_count": 350,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Dr. Deepa Krishnan",
+    "specialization_id": 8,
+    "qualifications": "MBBS, MS (Orthopaedics)",
+    "experience_years": 12,
+    "hospital_id": 4,
+    "rating": 4.7,
+    "review_count": 198,
+    "consultation_fee_inr": 1100,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Dr. Asha Fernandes",
+    "specialization_id": 9,
+    "qualifications": "MBBS, MD, DM (Rheumatology)",
+    "experience_years": 14,
+    "hospital_id": 1,
+    "rating": 4.8,
+    "review_count": 143,
+    "consultation_fee_inr": 1300,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Dr. Karthik Subramanian",
+    "specialization_id": 9,
+    "qualifications": "MBBS, MD, DM (Rheumatology)",
+    "experience_years": 8,
+    "hospital_id": 6,
+    "rating": 4.4,
+    "review_count": 64,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Dr. Neha Agarwal",
+    "specialization_id": 10,
+    "qualifications": "MBBS, MD (Dermatology)",
+    "experience_years": 10,
+    "hospital_id": 2,
+    "rating": 4.6,
+    "review_count": 227,
+    "consultation_fee_inr": 800,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Dr. Siddharth Das",
+    "specialization_id": 10,
+    "qualifications": "MBBS, MD (Dermatology)",
+    "experience_years": 6,
+    "hospital_id": 7,
+    "rating": 4.3,
+    "review_count": 88,
+    "consultation_fee_inr": 700,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Dr. Ritu Malhotra",
+    "specialization_id": 11,
+    "qualifications": "MBBS, MD (Infectious Diseases)",
+    "experience_years": 16,
+    "hospital_id": 5,
+    "rating": 4.7,
+    "review_count": 132,
+    "consultation_fee_inr": 1200,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Dr. Varun Shenoy",
+    "specialization_id": 11,
+    "qualifications": "MBBS, MD (Infectious Diseases)",
+    "experience_years": 11,
+    "hospital_id": 6,
+    "rating": 4.5,
+    "review_count": 77,
+    "consultation_fee_inr": 1000,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Dr. Pooja Venkatesh",
+    "specialization_id": 12,
+    "qualifications": "MBBS, MD, DM (Nephrology)",
+    "experience_years": 13,
+    "hospital_id": 5,
+    "rating": 4.8,
+    "review_count": 156,
+    "consultation_fee_inr": 1400,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Dr. Harish Murthy",
+    "specialization_id": 12,
+    "qualifications": "MBBS, MD, DM (Nephrology)",
+    "experience_years": 21,
+    "hospital_id": 3,
+    "rating": 4.6,
+    "review_count": 264,
+    "consultation_fee_inr": 1500,
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  }
+]

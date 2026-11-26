@@ -1,0 +1,484 @@
+[
+  {
+    "disease_id": "cold",
+    "diagnostic_tests": [
+      "Usually none — diagnosed from symptoms"
+    ],
+    "approaches": [
+      "Rest and plenty of fluids",
+      "Saline nasal rinses or steam",
+      "Over-the-counter symptom relief as advised by a pharmacist"
+    ],
+    "lifestyle": [
+      "Warm fluids and adequate sleep",
+      "Avoid smoking and second-hand smoke"
+    ],
+    "prevention": [
+      "Frequent hand-washing",
+      "Avoid touching your face",
+      "Cover coughs and sneezes"
+    ]
+  },
+  {
+    "disease_id": "flu",
+    "diagnostic_tests": [
+      "Rapid influenza test",
+      "RT-PCR swab"
+    ],
+    "approaches": [
+      "Rest, fluids and fever management",
+      "Antiviral medicines may be prescribed by a doctor for high-risk patients"
+    ],
+    "lifestyle": [
+      "Stay home until fever-free for 24 hours",
+      "Light, easily digested meals"
+    ],
+    "prevention": [
+      "Annual flu vaccination",
+      "Hand hygiene",
+      "Masks in crowded places during outbreaks"
+    ]
+  },
+  {
+    "disease_id": "covid",
+    "diagnostic_tests": [
+      "Rapid antigen test",
+      "RT-PCR",
+      "Pulse oximetry"
+    ],
+    "approaches": [
+      "Supportive care at home for mild illness",
+      "Doctor-directed antiviral treatment for high-risk patients",
+      "Hospital care for low oxygen levels"
+    ],
+    "lifestyle": [
+      "Isolate while symptomatic",
+      "Hydration and rest"
+    ],
+    "prevention": [
+      "Up-to-date vaccination",
+      "Ventilation and masks in high-risk settings"
+    ]
+  },
+  {
+    "disease_id": "asthma",
+    "diagnostic_tests": [
+      "Spirometry",
+      "Peak flow monitoring",
+      "Allergy testing"
+    ],
+    "approaches": [
+      "Inhaled reliever and preventer medicines prescribed by a doctor",
+      "A written asthma action plan",
+      "Identifying and avoiding triggers"
+    ],
+    "lifestyle": [
+      "Avoid smoke and known triggers",
+      "Regular exercise with a proper warm-up"
+    ],
+    "prevention": [
+      "Annual flu vaccine",
+      "Keep indoor air clean",
+      "Review inhaler technique regularly"
+    ]
+  },
+  {
+    "disease_id": "pneumonia",
+    "diagnostic_tests": [
+      "Chest X-ray",
+      "Blood tests",
+      "Pulse oximetry",
+      "Sputum culture"
+    ],
+    "approaches": [
+      "Antibiotics when bacterial, as prescribed by a doctor",
+      "Oxygen and hospital care for severe cases",
+      "Rest and fluids"
+    ],
+    "lifestyle": [
+      "Complete any prescribed course of treatment",
+      "Return to activity gradually"
+    ],
+    "prevention": [
+      "Pneumococcal and flu vaccines",
+      "Stop smoking",
+      "Hand hygiene"
+    ]
+  },
+  {
+    "disease_id": "gerd",
+    "diagnostic_tests": [
+      "Clinical assessment",
+      "Upper GI endoscopy",
+      "24-hour pH monitoring"
+    ],
+    "approaches": [
+      "Lifestyle changes first",
+      "Acid-reducing medicines as advised by a doctor",
+      "Surgery for severe, persistent cases"
+    ],
+    "lifestyle": [
+      "Smaller meals and no food 3 hours before bed",
+      "Raise the head of the bed",
+      "Limit trigger foods"
+    ],
+    "prevention": [
+      "Maintain a healthy weight",
+      "Avoid tight clothing after meals"
+    ]
+  },
+  {
+    "disease_id": "gastro",
+    "diagnostic_tests": [
+      "Usually diagnosed from symptoms",
+      "Stool tests if severe or prolonged"
+    ],
+    "approaches": [
+      "Oral rehydration solution",
+      "Gradual return to bland foods",
+      "Doctor-directed treatment for bacterial or parasitic causes"
+    ],
+    "lifestyle": [
+      "Small, frequent sips of fluid",
+      "Rest"
+    ],
+    "prevention": [
+      "Safe drinking water",
+      "Hand-washing",
+      "Food hygiene"
+    ]
+  },
+  {
+    "disease_id": "migraine",
+    "diagnostic_tests": [
+      "Clinical diagnosis with a headache diary",
+      "MRI or CT only if warning signs are present"
+    ],
+    "approaches": [
+      "Acute and preventive treatment options chosen with a doctor",
+      "Rest in a dark, quiet room",
+      "Trigger management"
+    ],
+    "lifestyle": [
+      "Regular sleep and meals",
+      "Hydration",
+      "Stress management"
+    ],
+    "prevention": [
+      "Keep a headache diary",
+      "Limit caffeine and alcohol"
+    ]
+  },
+  {
+    "disease_id": "tension",
+    "diagnostic_tests": [
+      "Clinical assessment"
+    ],
+    "approaches": [
+      "Rest and relaxation techniques",
+      "Posture and workstation correction",
+      "Pharmacist or doctor advice on pain relief"
+    ],
+    "lifestyle": [
+      "Regular screen breaks",
+      "Exercise",
+      "Hydration"
+    ],
+    "prevention": [
+      "Stress management",
+      "Consistent sleep routine"
+    ]
+  },
+  {
+    "disease_id": "htn",
+    "diagnostic_tests": [
+      "Repeated blood pressure measurements",
+      "Blood and urine tests",
+      "ECG"
+    ],
+    "approaches": [
+      "Lifestyle changes",
+      "Blood pressure medicines prescribed and monitored by a doctor"
+    ],
+    "lifestyle": [
+      "Reduce salt",
+      "A DASH-style diet rich in vegetables and fruit",
+      "30 minutes of activity on most days",
+      "Limit alcohol"
+    ],
+    "prevention": [
+      "Regular blood pressure checks from age 18",
+      "Healthy weight"
+    ]
+  },
+  {
+    "disease_id": "acs",
+    "diagnostic_tests": [
+      "ECG",
+      "Troponin blood test",
+      "Coronary angiography"
+    ],
+    "approaches": [
+      "Emergency hospital treatment",
+      "Procedures to restore blood flow",
+      "Cardiac rehabilitation"
+    ],
+    "lifestyle": [
+      "A structured cardiac rehabilitation programme",
+      "Heart-healthy diet"
+    ],
+    "prevention": [
+      "Do not smoke",
+      "Control blood pressure, cholesterol and blood sugar",
+      "Regular exercise"
+    ]
+  },
+  {
+    "disease_id": "stroke",
+    "diagnostic_tests": [
+      "CT or MRI of the brain",
+      "Blood tests",
+      "ECG"
+    ],
+    "approaches": [
+      "Emergency clot-dissolving or clot-removal treatment",
+      "Stroke-unit care",
+      "Rehabilitation"
+    ],
+    "lifestyle": [
+      "Rehabilitation and therapy",
+      "A secondary prevention plan"
+    ],
+    "prevention": [
+      "Control blood pressure",
+      "Treat atrial fibrillation",
+      "Do not smoke"
+    ]
+  },
+  {
+    "disease_id": "mening",
+    "diagnostic_tests": [
+      "Lumbar puncture",
+      "Blood cultures",
+      "CT scan"
+    ],
+    "approaches": [
+      "Emergency hospital treatment with intravenous medicines"
+    ],
+    "lifestyle": [
+      "Follow-up hearing and neurological checks"
+    ],
+    "prevention": [
+      "Meningococcal, pneumococcal and Hib vaccines"
+    ]
+  },
+  {
+    "disease_id": "t2d",
+    "diagnostic_tests": [
+      "Fasting plasma glucose",
+      "HbA1c",
+      "Oral glucose tolerance test"
+    ],
+    "approaches": [
+      "Diet and exercise",
+      "Glucose-lowering medicines prescribed and monitored by a doctor",
+      "Regular eye, kidney and foot checks"
+    ],
+    "lifestyle": [
+      "A balanced plate with fibre and fewer refined carbohydrates",
+      "150 minutes of activity a week",
+      "Weight management"
+    ],
+    "prevention": [
+      "Healthy weight",
+      "Regular screening if at risk"
+    ]
+  },
+  {
+    "disease_id": "hypo",
+    "diagnostic_tests": [
+      "TSH",
+      "Free T4",
+      "Thyroid antibodies"
+    ],
+    "approaches": [
+      "Thyroid hormone replacement prescribed and monitored by a doctor",
+      "Regular blood tests"
+    ],
+    "lifestyle": [
+      "Take treatment consistently",
+      "Balanced diet with adequate iodine"
+    ],
+    "prevention": [
+      "Use iodised salt",
+      "Screening in high-risk groups"
+    ]
+  },
+  {
+    "disease_id": "anemia",
+    "diagnostic_tests": [
+      "Complete blood count",
+      "Serum ferritin",
+      "Tests to find the cause of blood loss"
+    ],
+    "approaches": [
+      "Iron replacement as advised by a doctor",
+      "Treating the underlying cause"
+    ],
+    "lifestyle": [
+      "Iron-rich foods such as leafy greens, legumes and meat",
+      "Vitamin C with meals helps absorption"
+    ],
+    "prevention": [
+      "Balanced diet",
+      "Screening during pregnancy"
+    ]
+  },
+  {
+    "disease_id": "dep",
+    "diagnostic_tests": [
+      "Clinical assessment by a professional",
+      "Screening questionnaires such as PHQ-9",
+      "Blood tests to rule out thyroid problems or anaemia"
+    ],
+    "approaches": [
+      "Talking therapies such as CBT",
+      "Medicines when prescribed by a doctor",
+      "Combined care for moderate to severe depression"
+    ],
+    "lifestyle": [
+      "A regular daily routine and physical activity",
+      "Stay connected with people you trust",
+      "Limit alcohol"
+    ],
+    "prevention": [
+      "Early support during stressful periods",
+      "Good sleep habits"
+    ]
+  },
+  {
+    "disease_id": "gad",
+    "diagnostic_tests": [
+      "Clinical assessment",
+      "GAD-7 questionnaire",
+      "Tests to rule out thyroid or heart causes"
+    ],
+    "approaches": [
+      "CBT and other talking therapies",
+      "Medicines when prescribed by a doctor",
+      "Relaxation training"
+    ],
+    "lifestyle": [
+      "Regular exercise",
+      "Limit caffeine",
+      "Breathing and mindfulness practice"
+    ],
+    "prevention": [
+      "Stress management",
+      "Early support"
+    ]
+  },
+  {
+    "disease_id": "oa",
+    "diagnostic_tests": [
+      "Clinical examination",
+      "X-ray"
+    ],
+    "approaches": [
+      "Exercise and physiotherapy",
+      "Weight management",
+      "Doctor-guided pain relief",
+      "Joint replacement for severe cases"
+    ],
+    "lifestyle": [
+      "Low-impact exercise such as walking or swimming",
+      "Strengthening exercises"
+    ],
+    "prevention": [
+      "Healthy weight",
+      "Protect joints from injury"
+    ]
+  },
+  {
+    "disease_id": "ra",
+    "diagnostic_tests": [
+      "Rheumatoid factor",
+      "Anti-CCP antibodies",
+      "ESR and CRP",
+      "X-ray or ultrasound"
+    ],
+    "approaches": [
+      "Disease-modifying treatment started early by a rheumatologist",
+      "Physiotherapy"
+    ],
+    "lifestyle": [
+      "Balance rest and activity",
+      "Stop smoking"
+    ],
+    "prevention": [
+      "Early diagnosis helps prevent joint damage"
+    ]
+  },
+  {
+    "disease_id": "eczema",
+    "diagnostic_tests": [
+      "Clinical diagnosis",
+      "Patch or allergy testing if needed"
+    ],
+    "approaches": [
+      "Regular emollients (moisturisers)",
+      "Topical treatments prescribed by a doctor",
+      "Trigger avoidance"
+    ],
+    "lifestyle": [
+      "Short, lukewarm showers",
+      "Fragrance-free products",
+      "Cotton clothing"
+    ],
+    "prevention": [
+      "Moisturise daily"
+    ]
+  },
+  {
+    "disease_id": "dengue",
+    "diagnostic_tests": [
+      "NS1 antigen test",
+      "Dengue IgM/IgG",
+      "Platelet count"
+    ],
+    "approaches": [
+      "Rest and oral fluids",
+      "Fever relief only on medical advice — avoid self-medicating with painkillers such as ibuprofen",
+      "Hospital monitoring if warning signs appear"
+    ],
+    "lifestyle": [
+      "Plenty of fluids",
+      "Rest"
+    ],
+    "prevention": [
+      "Remove standing water",
+      "Mosquito repellent and nets"
+    ]
+  },
+  {
+    "disease_id": "ckd",
+    "diagnostic_tests": [
+      "Serum creatinine and eGFR",
+      "Urine albumin test",
+      "Kidney ultrasound"
+    ],
+    "approaches": [
+      "Control of blood pressure and blood sugar",
+      "Medicines prescribed by a nephrologist",
+      "Dialysis or transplant in kidney failure"
+    ],
+    "lifestyle": [
+      "Limit salt",
+      "Protein and potassium as advised by a dietitian",
+      "Avoid unnecessary painkillers"
+    ],
+    "prevention": [
+      "Regular screening if you have diabetes or hypertension"
+    ]
+  }
+]

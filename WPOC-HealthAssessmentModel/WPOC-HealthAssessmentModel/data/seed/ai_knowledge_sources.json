@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Conditions library (23 reviewed entries)",
+    "type": "Database table",
+    "status": "Approved"
+  },
+  {
+    "name": "Symptoms library (74 entries)",
+    "type": "Database table",
+    "status": "Approved"
+  },
+  {
+    "name": "Patient education leaflets — respiratory",
+    "type": "PDF set · 12 docs",
+    "status": "In review"
+  },
+  {
+    "name": "Emergency warning signs protocol",
+    "type": "Internal guideline",
+    "status": "Approved"
+  },
+  {
+    "name": "Medical terminology glossary",
+    "type": "Database table",
+    "status": "Approved"
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "fever",
+    "name": "Fever",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "fatigue",
+    "name": "Fatigue",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "chills",
+    "name": "Chills",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "nsweat",
+    "name": "Night sweats",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "wloss",
+    "name": "Unexplained weight loss",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "wgain",
+    "name": "Unexplained weight gain",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "appetite",
+    "name": "Loss of appetite",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "thirst",
+    "name": "Excessive thirst",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "urination",
+    "name": "Frequent urination",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "lymph",
+    "name": "Swollen lymph nodes",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "coldint",
+    "name": "Feeling cold easily",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "heatint",
+    "name": "Heat intolerance or excess sweating",
+    "category": "General",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "cough",
+    "name": "Dry cough",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "phlegm",
+    "name": "Cough with phlegm",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "sob",
+    "name": "Shortness of breath",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "wheeze",
+    "name": "Wheezing",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "throat",
+    "name": "Sore throat",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "runny",
+    "name": "Runny nose",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "congestion",
+    "name": "Nasal congestion",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "sneeze",
+    "name": "Sneezing",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "chesttight",
+    "name": "Chest tightness",
+    "category": "Respiratory",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "hemoptysis",
+    "name": "Coughing up blood",
+    "category": "Respiratory",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "nausea",
+    "name": "Nausea",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "vomit",
+    "name": "Vomiting",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "diarrhea",
+    "name": "Diarrhoea",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "constip",
+    "name": "Constipation",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "abdpain",
+    "name": "Abdominal pain",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "bloat",
+    "name": "Bloating",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "heartburn",
+    "name": "Heartburn",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "regurg",
+    "name": "Sour taste or regurgitation",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "swallow",
+    "name": "Difficulty swallowing",
+    "category": "Digestive",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "bloodstool",
+    "name": "Blood in stool or black stool",
+    "category": "Digestive",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "headache",
+    "name": "Headache",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "dizzy",
+    "name": "Dizziness",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "numb",
+    "name": "Numbness or tingling",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "confusion",
+    "name": "Confusion",
+    "category": "Neurological",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "weakside",
+    "name": "Sudden weakness on one side",
+    "category": "Neurological",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "slurred",
+    "name": "Slurred speech",
+    "category": "Neurological",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "blurvis",
+    "name": "Blurred vision",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "photo",
+    "name": "Sensitivity to light",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "aura",
+    "name": "Visual aura (flashing lights)",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "memory",
+    "name": "Memory problems",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "tremor",
+    "name": "Tremor",
+    "category": "Neurological",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "chestpain",
+    "name": "Chest pain or pressure",
+    "category": "Cardiovascular",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "armpain",
+    "name": "Pain spreading to arm, jaw or back",
+    "category": "Cardiovascular",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "palp",
+    "name": "Palpitations",
+    "category": "Cardiovascular",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "legswell",
+    "name": "Swelling in legs or ankles",
+    "category": "Cardiovascular",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "faint",
+    "name": "Fainting",
+    "category": "Cardiovascular",
+    "is_red_flag": true,
+    "is_active": true
+  },
+  {
+    "id": "highbp",
+    "name": "High blood pressure reading",
+    "category": "Cardiovascular",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "rash",
+    "name": "Rash",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "itch",
+    "name": "Itching",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "dryskin",
+    "name": "Dry skin",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "hives",
+    "name": "Hives",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "hairthin",
+    "name": "Hair thinning",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "pale",
+    "name": "Pale skin",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "jaundice",
+    "name": "Yellowing of skin or eyes",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "slowheal",
+    "name": "Slow-healing wounds",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "bruise",
+    "name": "Easy bruising",
+    "category": "Skin-related",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "jointpain",
+    "name": "Joint pain",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "stiff",
+    "name": "Morning joint stiffness",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "jointswell",
+    "name": "Joint swelling",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "myalgia",
+    "name": "Muscle aches",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "bodyache",
+    "name": "Severe body ache",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "backpain",
+    "name": "Back pain",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "neckstiff",
+    "name": "Stiff neck",
+    "category": "Musculoskeletal",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "sad",
+    "name": "Persistent low mood",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "anhedonia",
+    "name": "Loss of interest or pleasure",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "anxious",
+    "name": "Excessive worry",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "restless",
+    "name": "Restlessness",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "panic",
+    "name": "Panic attacks",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "insomnia",
+    "name": "Trouble sleeping",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "irritable",
+    "name": "Irritability",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "concentrate",
+    "name": "Difficulty concentrating",
+    "category": "Mental health",
+    "is_red_flag": false,
+    "is_active": true
+  },
+  {
+    "id": "selfharm",
+    "name": "Thoughts of self-harm",
+    "category": "Mental health",
+    "is_red_flag": true,
+    "is_active": true
+  }
+]

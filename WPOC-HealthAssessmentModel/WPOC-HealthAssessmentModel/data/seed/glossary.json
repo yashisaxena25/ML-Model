@@ -1,0 +1,66 @@
+[
+  {
+    "term": "hba1c",
+    "definition": "HbA1c is a blood test showing your average blood sugar over the past 2–3 months. It is used to diagnose and monitor diabetes."
+  },
+  {
+    "term": "tsh",
+    "definition": "TSH (thyroid-stimulating hormone) is made by the pituitary gland. A high TSH usually suggests an underactive thyroid; a low TSH can suggest an overactive one."
+  },
+  {
+    "term": "egfr",
+    "definition": "eGFR (estimated glomerular filtration rate) estimates how well your kidneys filter blood. Lower numbers mean reduced kidney function."
+  },
+  {
+    "term": "spirometry",
+    "definition": "Spirometry is a breathing test: you blow hard into a tube to measure how much air your lungs hold and how fast you can empty them. It helps diagnose asthma and COPD."
+  },
+  {
+    "term": "ecg",
+    "definition": "An ECG (electrocardiogram) records the heart's electrical activity using stickers on the chest. It is quick and painless."
+  },
+  {
+    "term": "troponin",
+    "definition": "Troponin is a protein released into the blood when heart muscle is damaged. It is a key test when a heart attack is suspected."
+  },
+  {
+    "term": "cbc",
+    "definition": "A CBC (complete blood count) measures red cells, white cells and platelets. It can reveal anaemia, infection and other conditions."
+  },
+  {
+    "term": "platelet",
+    "definition": "Platelets are blood cells that help clotting. In dengue, platelet counts can fall, so doctors monitor them closely."
+  },
+  {
+    "term": "cbt",
+    "definition": "CBT (cognitive behavioural therapy) is a structured talking therapy that helps you notice and change unhelpful thought and behaviour patterns."
+  },
+  {
+    "term": "phq-9",
+    "definition": "PHQ-9 is a 9-question screening questionnaire for depression. It supports, but does not replace, a clinical assessment."
+  },
+  {
+    "term": "endoscopy",
+    "definition": "An endoscopy uses a thin flexible camera to look inside the food pipe, stomach or bowel."
+  },
+  {
+    "term": "autoimmune",
+    "definition": "Autoimmune means the immune system mistakenly attacks the body's own tissues, as in rheumatoid arthritis or Hashimoto's thyroiditis."
+  },
+  {
+    "term": "chronic",
+    "definition": "Chronic describes a condition that lasts a long time (usually 3 months or more) or keeps coming back. Acute means sudden and usually short-lived."
+  },
+  {
+    "term": "acute",
+    "definition": "Acute means a condition that starts suddenly and is usually short-lived. Chronic means long-lasting."
+  },
+  {
+    "term": "bmi",
+    "definition": "BMI (body mass index) is weight in kilograms divided by height in metres squared. It is a rough screening measure, not a diagnosis."
+  },
+  {
+    "term": "ns1",
+    "definition": "NS1 is a dengue antigen test that can detect infection in the first few days of fever."
+  }
+]
