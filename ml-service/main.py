@@ -1,3 +1,4 @@
+
 from pathlib import Path
 import asyncio
 import json
@@ -6,8 +7,7 @@ import math
 import os
 import re
 import time
-from typing import Any
-from typing import Literal
+from typing import Any, Literal
 
 import httpx
 import joblib
@@ -19,16 +19,14 @@ from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
+
 from history_store import create_prediction, get_history
 
 logger = logging.getLogger("healthwise.nearby")
+
 app = FastAPI(title="Disease Prediction API", version="1.0.0")
-local_cors_origins = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-    "http://localhost:5174",
-    "http://127.0.0.1:5174",
-]
+
+# Local development origins
 local_cors_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
@@ -36,24 +34,29 @@ local_cors_origins = [
     "http://127.0.0.1:5174",
 ]
 
+# Origins configured through Render environment variables
 configured_cors_origins = [
     origin.strip().rstrip("/")
     for origin in os.getenv("CORS_ORIGINS", "").split(",")
     if origin.strip()
 ]
 
+# Production frontend origins (Vercel)
 production_cors_origins = [
     "https://health-assessment-wpoc-demo1-git-main-wpoc-demo.vercel.app",
     "https://health-assessment-wpoc-demo1.vercel.app",
 ]
 
+# Combine and remove duplicates
+allowed_origins = list(dict.fromkeys([
+    *local_cors_origins,
+    *configured_cors_origins,
+    *production_cors_origins,
+]))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=list(dict.fromkeys([
-        *local_cors_origins,
-        *configured_cors_origins,
-        *production_cors_origins,
-    ])),
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
