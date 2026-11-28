@@ -29,16 +29,34 @@ local_cors_origins = [
     "http://localhost:5174",
     "http://127.0.0.1:5174",
 ]
+local_cors_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:5174",
+    "http://127.0.0.1:5174",
+]
+
 configured_cors_origins = [
     origin.strip().rstrip("/")
     for origin in os.getenv("CORS_ORIGINS", "").split(",")
     if origin.strip()
 ]
+
+production_cors_origins = [
+    "https://health-assessment-wpoc-demo1-git-main-wpoc-demo.vercel.app",
+    "https://health-assessment-wpoc-demo1.vercel.app",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=list(dict.fromkeys([*local_cors_origins, *configured_cors_origins])),
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
+    allow_origins=list(dict.fromkeys([
+        *local_cors_origins,
+        *configured_cors_origins,
+        *production_cors_origins,
+    ])),
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 model = joblib.load(BASE_DIR / "models" / "disease_model.joblib")
