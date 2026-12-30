@@ -79,13 +79,13 @@
     return payload;
   }
 
-  async function sendChat(message, history = []) {
+  async function sendChat(message, history = [], assessment = null) {
     let response;
     try {
       response = await global.fetch(`${API_URL}/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, history }),
+        body: JSON.stringify({ message, history, ...(assessment ? { assessment } : {}) }),
       });
     } catch {
       throw new Error('Could not reach the health guide. Check that the ML service is running at ' + API_URL + '.');

@@ -3,6 +3,87 @@
 /* ============ helpers ============ */
 const $=s=>document.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderChatMarkdown(value){
+ // Only these generated elements enter the chat HTML. All source text is escaped.
+ const safeUrl=url=>{
+  try{const parsed=new URL(url);return ['https:','http:'].includes(parsed.protocol)&&!parsed.username&&!parsed.password?parsed.href:null}catch{return null}
+ };
+ function inline(text,depth=0,links=true){
+  if(depth>8)return h(text);
+  let out='',plain='';
+  const flush=()=>{out+=h(plain);plain=''};
+  for(let i=0;i<text.length;){
+   const rest=text.slice(i);
+   const math=rest.match(/^\\(?:\([\s\S]*?\\\)|\[[\s\S]*?\\\])/);
+   if(math){plain+=math[0];i+=math[0].length;continue}
+   const escape=rest.match(/^\\([\\`*{}\[\]()#+\-.!_>])/);
+   if(escape){plain+=escape[1];i+=escape[0].length;continue}
+   const code=rest.match(/^`([^`\n]+)`/);
+   if(code){flush();out+=`<code>${h(code[1])}</code>`;i+=code[0].length;continue}
+   const link=links&&rest.match(/^\[([^\]\n]+)\]\((<[^<>\s]+>|(?:[^\s()]|\([^()\s]*\))+)(?:\s+"[^"\n]*")?\)/);
+   if(link){flush();const url=safeUrl(link[2].replace(/^<|>$/g,'')),label=inline(link[1],depth+1,false);out+=url?`<a href="${h(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`:label;i+=link[0].length;continue}
+   const auto=links&&rest.match(/^<(https?:\/\/[^\s<>]+)>/i);
+   if(auto){flush();const url=safeUrl(auto[1]);out+=url?`<a href="${h(url)}" target="_blank" rel="noopener noreferrer">${h(auto[1])}</a>`:h(auto[1]);i+=auto[0].length;continue}
+   const emphasis=rest.match(/^(\*\*|__)(\S(?:[^\n]*?\S)?)\1/)||rest.match(/^(\*|_)(\S(?:[^\n]*?\S)?)\1/);
+   if(emphasis&&!(emphasis[1].includes('_')&&i>0&&/\w/.test(text[i-1]))){
+    flush();const tag=emphasis[1].length===2?'strong':'em';out+=`<${tag}>${inline(emphasis[2],depth+1,links)}</${tag}>`;i+=emphasis[0].length;continue;
+   }
+   plain+=text[i++];
+  }
+  flush();return out;
+ }
+ let source=String(value??'').replace(/\r\n?/g,'\n');
+ // Normalize escaped block markers and Markdown hard breaks while retaining commands such as \alpha.
+ let inFence=false;
+ source=source.split('\n').map(line=>{
+  if(/^ {0,3}(?:`{3,}|~{3,})/.test(line)){inFence=!inFence;return line}
+  if(inFence)return line;
+  if(/^\s*\\(?:#{1,6}(?:\s|$)|-{3,}\s*$)/.test(line))line=line.replace(/^(\s*)\\/,'$1');
+  line=line.split(/(`[^`]*`)/).map((part,i)=>i%2?part:part
+   .replace(/\\\*\\\*([^*\n]+)\\\*\\\*/g,'**$1**')
+   .replace(/\\\*([^*\n]+)\\\*/g,'*$1*')).join('');
+  return line.replace(/(?<!\\)\\\s*$/,'');
+ }).join('\n');
+ const marker=line=>line.match(/^( *)([-+*]|\d+[.)])\s+(.+)$/);
+ const heading=line=>line.match(/^ {0,3}(#{1,6})\s+(.+?)\s*#*\s*$/);
+ const rule=line=>/^ {0,3}(?:-{3,}|\*{3,}|_{3,})\s*$/.test(line);
+ const fence=line=>line.match(/^ {0,3}(`{3,}|~{3,})[^\n]*$/);
+ function blocks(lines,depth=0){
+  if(depth>12)return `<p>${lines.map(line=>inline(line)).join('<br>')}</p>`;
+  const out=[];
+  for(let i=0;i<lines.length;){
+   const line=lines[i];if(!line.trim()){i++;continue}
+   const f=fence(line);
+   if(f){const code=[];i++;while(i<lines.length&&!lines[i].trim().startsWith(f[1]))code.push(lines[i++]);if(i<lines.length)i++;out.push(`<pre><code>${h(code.join('\n'))}</code></pre>`);continue}
+   const title=heading(line);
+   if(title){const level=title[1].length;out.push(`<h${level}>${inline(title[2])}</h${level}>`);i++;continue}
+   if(rule(line)){out.push('<hr>');i++;continue}
+   const first=marker(line);
+   if(first){
+    const indent=first[1].length,ordered=/^\d/.test(first[2]),tag=ordered?'ol':'ul',items=[];
+    while(i<lines.length){
+     const match=marker(lines[i]);if(!match||match[1].length!==indent||/^\d/.test(match[2])!==ordered)break;
+     const item=[match[3]],contentIndent=indent+match[2].length+1;i++;
+     while(i<lines.length){
+      const next=lines[i],nextMarker=marker(next),spaces=next.match(/^ */)[0].length;
+      if(nextMarker&&spaces<=indent)break;
+      if(!next.trim()){let j=i+1;while(j<lines.length&&!lines[j].trim())j++;if(j===lines.length||lines[j].match(/^ */)[0].length<=indent)break;item.push('');i++;continue}
+      if(spaces<=indent)break;
+      item.push(next.slice(Math.min(spaces,contentIndent)));i++;
+     }
+     items.push(`<li>${blocks(item,depth+1)}</li>`);
+     if(i<lines.length&&!lines[i].trim()){let j=i;while(j<lines.length&&!lines[j].trim())j++;const next=marker(lines[j]||'');if(next&&next[1].length===indent&&/^\d/.test(next[2])===ordered)i=j;else break}
+    }
+    const start=ordered?Number.parseInt(first[2],10):1;out.push(`<${tag}${ordered&&start!==1?` start="${start}"`:''}>${items.join('')}</${tag}>`);continue;
+   }
+   const para=[line.trim()];i++;
+   while(i<lines.length&&lines[i].trim()&&!heading(lines[i])&&!rule(lines[i])&&!fence(lines[i])&&!marker(lines[i]))para.push(lines[i++].trim());
+   out.push(`<p>${para.map(part=>inline(part)).join('<br>')}</p>`);
+  }
+  return out.join('');
+ }
+ return blocks(source.split('\n'));
+}
 const L=s=>s?s.split('|'):[];
 const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
 const IC={
@@ -25,12 +106,27 @@ const ic=k=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</s
 const S={sel:{},q:'',cat:'all',results:null,mlPrediction:null,mlLoading:false,mlError:'',requestId:0,unmappedSymptoms:[],flags:[],crisis:false,open:{},tcond:null,df:{sp:'rec',rt:0,fee:2000,sort:'dist'},hf:{km:10,facilityType:'all',specialty:'all'},selH:null,nearby:{status:'idle',origin:null,places:[],error:'',query:'',requestId:0,map:null,markers:null,radiusCircle:null,tileUrl:window.WPOC_OSM_TILE_URL||'https://tile.openstreetmap.org/{z}/{x}/{y}.png',stale:false,fallback:false},com:'all',cview:'feed',bm:new Set(),liked:new Set(),joined:new Set(['mind']),appts:[],profile:{name:'Asha Kumar',age:'34',sex:'Female',ht:'162',wt:'64',cond:'',allergy:'',meds:'',ec:''},chat:[],chatLoading:false,chatError:'',atab:'overview',relD:'cold',prefs:{ai:'OpenAI',model:'gpt-4o-mini',map:'Google Maps',data:'Connected ML service',anon:true,notif:true}};
 try{const x=JSON.parse(localStorage.getItem('cc-demo')||'null');if(x){S.appts=x.appts||[];Object.assign(S.profile,x.profile||{});S.joined=new Set(x.joined||['mind']);S.bm=new Set(x.bm||[])}}catch(e){}
 const save=()=>{try{localStorage.setItem('cc-demo',JSON.stringify({appts:S.appts,profile:S.profile,joined:[...S.joined],bm:[...S.bm]}))}catch(e){}};
-function resetPrediction(){S.requestId++;S.mlPrediction=null;S.mlLoading=false;S.mlError='';S.unmappedSymptoms=[];S.results=null;S.flags=[];S.crisis=false}
+S.assessment=null;S.chatAssessment=null;S.chatRequestId=0;
+function clearAssessmentContext(){
+ S.assessment=null;
+ if(S.chatAssessment){S.chatAssessment=null;S.chat=[];S.chatError='';S.chatLoading=false;S.chatRequestId++}
+}
+function resetPrediction(){clearAssessmentContext();S.requestId++;S.mlPrediction=null;S.mlLoading=false;S.mlError='';S.unmappedSymptoms=[];S.results=null;S.flags=[];S.crisis=false}
+function bindAssessmentChat(){
+ if(!S.assessment||S.mlLoading)return false;
+ if(S.chatAssessment!==S.assessment){S.chatRequestId++;S.chat=[];S.chatError='';S.chatLoading=false;S.chatAssessment=S.assessment}
+ return true;
+}
+function openAssessmentChat(){
+ if(!bindAssessmentChat())return;
+ if(location.hash!=='#assistant')location.hash='assistant';else render();
+}
 
 /* ============ ML prediction through the existing FastAPI service ============ */
 async function evaluate(){
  const ids=Object.keys(S.sel);if(!ids.length||S.mlLoading)return;
  const requestId=++S.requestId;
+ clearAssessmentContext();
  const has=i=>!!S.sel[i],f=[];
  if(has('chestpain')||has('armpain'))f.push('Chest pain or pain spreading to the arm, jaw or back can be a sign of a heart attack.');
  if(has('weakside')||has('slurred'))f.push('Sudden weakness on one side or slurred speech can be signs of a stroke. Note the time symptoms started.');
@@ -45,9 +141,10 @@ async function evaluate(){
  if(S.crisis){S.mlError='A model prediction was not requested for this selection. Please use the urgent support information above.';render();return}
  const mapped=window.WPOCApi.supportedSymptoms(ids);
  S.unmappedSymptoms=mapped.unsupported.map(SN);
+ S.assessment={predicted_condition:null,model_confidence:null,submitted_symptoms:[...mapped.symptoms],unsupported_symptoms:[...S.unmappedSymptoms],assessed_at:new Date().toISOString(),warning_signs:[...f]};
  if(!mapped.symptoms.length){S.mlError='The selected symptoms are not supported by the current ML model. Please choose at least one symptom the model supports, or contact a clinician for guidance.';render();return}
  S.mlLoading=true;render();
- try{const result=await window.WPOCApi.predict(mapped.symptoms);if(requestId===S.requestId)S.mlPrediction=result}
+ try{const result=await window.WPOCApi.predict(mapped.symptoms);if(requestId===S.requestId){S.mlPrediction=result;S.assessment={...S.assessment,predicted_condition:result.predicted_disease,model_confidence:Number.isFinite(result.confidence)&&result.confidence>=0&&result.confidence<=1?result.confidence:null}}}
  catch(error){if(requestId===S.requestId)S.mlError=error.message||'The prediction could not be completed. Please try again.'}
  finally{if(requestId===S.requestId){S.mlLoading=false;render()}}
 }
@@ -121,8 +218,8 @@ V.conditions=()=>{
   ${S.unmappedSymptoms.length?`<div class="alert amb small"><b>Some selected symptoms were not sent to the model:</b> ${S.unmappedSymptoms.map(h).join(', ')}. The result uses only the supported symptoms listed here.</div>`:''}
   <div class="card sp small"><b>Symptoms sent to the model:</b> ${supported.length?supported.map(i=>`<span class="tag">${h(SN(i))}</span>`).join(' '):'None'}<p class="tiny muted" style="margin:8px 0 0">The current model uses symptom presence only. Severity, duration, and frequency selections do not change its prediction.</p></div>
   ${S.mlLoading?`<div class="card sp" role="status" aria-live="polite"><span class="pill pt">Checking symptoms…</span><p class="muted" style="margin-bottom:0">Contacting the ML service for a prediction.</p></div>`:''}
-  ${S.mlError?`<div class="alert red sp" role="alert"><b>Prediction unavailable</b><p style="margin:6px 0 0">${h(S.mlError)}</p><a class="btn sm sp" href="#check">Review symptoms</a></div>`:''}
-  ${S.mlPrediction?`<div class="card sp"><div class="eyebrow">ML MODEL RESULT</div><h2 style="margin-top:8px">${h(S.mlPrediction.predicted_disease)}</h2>${info.description?`<p>${h(info.description)}</p>`:''}<div class="kv">${resultInfo(info,'symptoms','Commonly listed symptoms')}${resultInfo(info,'causes','Possible causes')}${resultInfo(info,'risk_factors','Risk factors')}${info.when_to_seek_help?`<div class="warn"><h4>When to seek help</h4><p>${h(info.when_to_seek_help)}</p></div>`:''}${resultInfo(info,'prevention','Prevention information')}${info.specialist?`<div><h4>Suggested specialist</h4><p>${h(info.specialist)}</p></div>`:''}</div><p class="tiny muted">${h(S.mlPrediction.disclaimer||'This educational prediction is not a medical diagnosis.')}</p><div class="row sp"><a class="btn sm" href="#treatment">Treatment & guidance</a><a class="btn sm g" href="#assistant">Ask the assistant</a></div></div>`:''}`;
+  ${S.mlError?`<div class="alert red sp" role="alert"><b>Prediction unavailable</b><p style="margin:6px 0 0">${h(S.mlError)}</p><a class="btn sm sp" href="#check">Review symptoms</a>${S.assessment?' <button class="btn sm g sp" data-a="assessment-chat">Ask the assistant</button>':''}</div>`:''}
+  ${S.mlPrediction?`<div class="card sp"><div class="eyebrow">ML MODEL RESULT</div><h2 style="margin-top:8px">${h(S.mlPrediction.predicted_disease)}</h2>${info.description?`<p>${h(info.description)}</p>`:''}<div class="kv">${resultInfo(info,'symptoms','Commonly listed symptoms')}${resultInfo(info,'causes','Possible causes')}${resultInfo(info,'risk_factors','Risk factors')}${info.when_to_seek_help?`<div class="warn"><h4>When to seek help</h4><p>${h(info.when_to_seek_help)}</p></div>`:''}${resultInfo(info,'prevention','Prevention information')}${info.specialist?`<div><h4>Suggested specialist</h4><p>${h(info.specialist)}</p></div>`:''}</div><p class="tiny muted">${h(S.mlPrediction.disclaimer||'This educational prediction is not a medical diagnosis.')}</p><div class="row sp"><a class="btn sm" href="#treatment">Treatment & guidance</a><button class="btn sm g" data-a="assessment-chat">Ask the assistant</button></div></div>`:''}`;
  }
  if(!S.results)return `<h1>Possible conditions</h1><div class="card empty"><h2>No symptoms evaluated yet</h2><p class="muted">Select your symptoms first and we'll show conditions in our reviewed library that share them.</p><a class="btn p" href="#check">Check your symptoms</a></div>`;
  const ids=Object.keys(S.sel);
@@ -325,13 +422,13 @@ function ai(q){
  return{html:`I can explain symptoms, conditions in our library, medical terms (try "what is HbA1c?"), suggest which specialist to see, or help you prepare questions for your doctor. What would you like to know?`,src:[]};
 }
 V.assistant=()=>{
- if(!S.chat.length)S.chat.push({me:0,content:'Hi! I can share general health information. I cannot diagnose or recommend medicines or doses.',html:`Hi! I can share general health information. I cannot diagnose or recommend medicines or doses.`,src:[]});
+ if(!S.chat.length)S.chat.push({me:0,content:'Hi! I can share general health information. I can help explain symptoms and health topics, but I can’t diagnose or recommend medicines or doses.',html:`Hi! I can share general health information. I can help explain symptoms and health topics, but I can’t diagnose or recommend medicines or doses.`,src:[]});
  const sugg=['Explain my symptom results','What is HbA1c?','Which specialist should I see?','Questions to ask my doctor about migraine','What dose of paracetamol should I take?'];
- return `<h1>AI health assistant</h1><p class="sub">Answers come from approved, reviewed content using retrieval (RAG). The assistant never presents a match as a diagnosis and never suggests prescription medicines or doses.</p>
- <div class="grid" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start" id="aigrid"><div class="card chat"><div class="msgs" id="msgs" aria-live="polite">${S.chat.map(m=>`<div class="msg ${m.me?'me':'ai'} ${m.cls||''}">${m.me?h(m.t):m.html}${!m.me&&m.src&&m.src.length?`<div class="src">Sources: ${m.src.map(h).join(' · ')}</div>`:''}</div>`).join('')}${S.chatLoading?'<div class="msg ai" role="status">Preparing a reply…</div>':''}</div>
+ return `<h1>AI health assistant</h1><p class="sub">Get clear, general health information in everyday language. The assistant can’t diagnose or recommend medicines or doses.</p>
+ <div class="grid" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start" id="aigrid"><div class="card chat">${S.chatAssessment?`<p class="sub small">Discussing your recent assessment${S.chatAssessment.predicted_condition?`: Possible ${h(S.chatAssessment.predicted_condition)}`:' (prediction unavailable)'}.</p>`:''}<div class="msgs" id="msgs" aria-live="polite">${S.chat.map(m=>`<div class="msg ${m.me?'me':'ai'} ${m.cls||''}">${m.me?h(m.t):m.html}${!m.me&&m.src&&m.src.length?`<div class="src">Sources: ${m.src.map(h).join(' · ')}</div>`:''}</div>`).join('')}${S.chatLoading?'<div class="msg ai" role="status">Preparing a reply…</div>':''}</div>
  <div class="chips" style="margin-top:10px">${sugg.map(s=>`<button class="chip" data-a="sugg" data-t="${h(s)}">${h(s)}</button>`).join('')}</div>
  <form class="chatin" data-f="chat"><input id="chatq" placeholder="Ask about a symptom, condition or medical term" aria-label="Message" autocomplete="off" maxlength="1200" ${S.chatLoading?'disabled':''}><button class="btn p" ${S.chatLoading?'disabled':''}>${S.chatLoading?'Sending…':'Send'}</button></form>${S.chatError?`<div class="alert red small sp" role="alert">${h(S.chatError)}</div>`:''}</div>
- <div class="card small"><h3>How this works</h3><ul class="l"><li>Messages are sent to the existing backend at <code>POST /chat</code>.</li><li>AI replies require the optional Groq key in the backend environment.</li><li>The backend includes an urgent-symptom response and general health information guardrails.</li><li>Do not share names or other identifying details.</li></ul><button class="btn sm sp" data-a="clearchat">Clear conversation</button></div></div>`;
+ <div class="card small"><h3>How this works</h3><ul class="l"><li>Messages are sent to the existing backend at <code>POST /chat</code>.</li><li>Chat replies require an Anthropic API key configured in the backend environment.</li><li>The backend includes an urgent-symptom response and general health information guardrails.</li><li>Do not share names or other identifying details.</li></ul><button class="btn sm sp" data-a="clearchat">Clear conversation</button></div></div>`;
 };
 
 V.profile=()=>{const p=S.profile,bmi=p.ht&&p.wt?(p.wt/((p.ht/100)**2)):0;
@@ -413,7 +510,7 @@ function render(){
  if(v==='assistant'){const m=$('#msgs');m.scrollTop=m.scrollHeight;const g=$('#aigrid');if(innerWidth<900)g.style.gridTemplateColumns='1fr'}
 }
 let lastV='';
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);render();if(v!==lastV){scrollTo(0,0);lastV=v}});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='assistant'&&lastV==='conditions')bindAssessmentChat();render();if(v!==lastV){scrollTo(0,0);lastV=v}});
 document.addEventListener('click',e=>{
  const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a,id=el.dataset.id;
  if(a==='close'){if(e.target===el||el.tagName==='BUTTON')closeM();return}
@@ -423,10 +520,11 @@ document.addEventListener('click',e=>{
  tog(){resetPrediction();if(S.sel[id])delete S.sel[id];else S.sel[id]={sev:'Moderate',dur:'1–3 days',freq:'Constant'};symList();selPanel()},
  clear(){resetPrediction();S.sel={};symList();selPanel()},
  eval(){evaluate()},
+ 'assessment-chat'(){openAssessmentChat()},
  open(){S.open[id]=!S.open[id];render()},
  treat(){S.tcond=id;location.hash='treatment'},
  findsp(){S.df.sp=String(id);location.hash='doctors';render()},
- askai(){location.hash='assistant';send('Tell me about '+DN(id).n)},
+ askai(){if(S.chatAssessment){S.chatRequestId++;S.chatLoading=false;S.chatAssessment=null;S.chat=[];S.chatError=''}location.hash='assistant';send('Tell me about '+DN(id).n)},
  book(){bookM(+id)},docp(){docM(+id)},contact(){contactM(+id)},
  loc(){closeM();S.selH=null;location.hash='nearby';render()},
  'nearby-select'(){selectNearbyPlace(id)},
@@ -438,9 +536,9 @@ document.addEventListener('click',e=>{
  bm(){const n=+id;S.bm.has(n)?S.bm.delete(n):S.bm.add(n);save();render()},
  report(){const p=DB.posts.find(x=>x.id==id);p.rep=(p.rep||0)+1;p.hidden=true;p.resolved=false;toast('Reported. A moderator will review this post.');render()},
  sugg(){send(el.dataset.t)},
- clearchat(){S.chat=[];render()},
+ clearchat(){S.chatRequestId++;S.chatLoading=false;S.chat=[];S.chatError='';render()},
  cxl(){const ap=S.appts.find(x=>x.id==id);ap.cx=true;save();toast('Appointment cancelled');render()},
- reset(){try{localStorage.removeItem('cc-demo')}catch(x){}S.appts=[];S.bm=new Set();S.joined=new Set(['mind']);S.sel={};resetPrediction();S.chat=[];S.chatError='';toast('Demo data reset');render()},
+ reset(){try{localStorage.removeItem('cc-demo')}catch(x){}S.appts=[];S.bm=new Set();S.joined=new Set(['mind']);S.sel={};resetPrediction();S.chatRequestId++;S.chatLoading=false;S.chat=[];S.chatError='';toast('Demo data reset');render()},
  atab(){S.atab=id;if(location.hash!=='#admin')location.hash='admin';else render()},
  rel(){const d=DN(S.relD);if(d.k.includes(id)){d.k=d.k.filter(x=>x!==id)}else if(d.s.includes(id)){d.s=d.s.filter(x=>x!==id);d.k.push(id)}else d.s.push(id);render()},
  edis(){edisM(id)},
@@ -454,7 +552,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.dataset.a2==='hf.km'){updateNearbyRadius(t.value);return}
  if(t.dataset.a2&&t.type==='range'){const [o,k]=t.dataset.a2.split('.');S[o][k]=+t.value;const lab=t.closest('label');if(lab)lab.firstChild.textContent=k==='km'?`Within ${t.value} km`:`Max fee: ${inr(t.value)}`;clearTimeout(t._t);t._t=setTimeout(render,250)}});
 document.addEventListener('change',e=>{const t=e.target;
- if(t.dataset.s){S.sel[t.dataset.s][t.dataset.k]=t.value;return}
+ if(t.dataset.s){resetPrediction();S.sel[t.dataset.s][t.dataset.k]=t.value;return}
  if(t.dataset.a==='act'){const m={sym:DB.sym,dis:DB.dis,doc:DB.doc,hosp:DB.hosp,com:DB.com}[t.dataset.k];const x=m.find(y=>String(y.id)===t.dataset.id);x.active=t.checked;toast((x.n)+(t.checked?' activated':' deactivated'));render();return}
  const k=t.dataset.a2;if(!k||t.type==='range')return;
  if(k==='tcond'){S.tcond=t.value;render()}
@@ -476,11 +574,12 @@ document.addEventListener('submit',e=>{const f=e.target,k=f.dataset.f;if(!k)retu
 });
 async function send(q){
  const message=String(q||'').trim();if(!message||S.chatLoading)return;
- const history=S.chat.slice(-8).map(m=>({role:m.me?'user':'assistant',content:m.me?m.t:(m.content||'')})).filter(m=>m.content).slice(0,8);
+ const requestId=++S.chatRequestId;
+ const history=S.chat.slice(-8).map(m=>({role:m.me?'user':'assistant',content:(m.me?m.t:(m.content||'')).slice(0,1200)})).filter(m=>m.content).slice(0,8);
  S.chat.push({me:1,t:message});S.chatLoading=true;S.chatError='';
  if(location.hash!=='#assistant')location.hash='assistant';else render();
- try{const reply=await window.WPOCApi.sendChat(message,history);const content=reply.reply.trim();S.chat.push({me:0,content,html:h(content).replace(/\n/g,'<br>'),src:[],cls:reply.urgent?'urgent':''})}
- catch(error){S.chatError=error.message||'The health guide could not reply. Please try again.'}
- finally{S.chatLoading=false;render();const input=$('#chatq');input&&input.focus()}
+ try{const reply=await window.WPOCApi.sendChat(message,history,S.chatAssessment);if(requestId!==S.chatRequestId)return;const content=reply.reply.trim();S.chat.push({me:0,content,html:renderChatMarkdown(content),src:[],cls:reply.urgent?'urgent':''})}
+ catch(error){if(requestId===S.chatRequestId)S.chatError=error.message||'The health guide could not reply. Please try again.'}
+ finally{if(requestId===S.chatRequestId){S.chatLoading=false;render();const input=$('#chatq');input&&input.focus()}}
 }
 render();lastV=location.hash.slice(1);
